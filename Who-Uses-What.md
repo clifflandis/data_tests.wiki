@@ -7,7 +7,7 @@ Please add/update your institution's entry below with information about each too
 
 
 
-<table class="wrapped relative-table confluenceTable" style="width: 85%;">
+<table class="wrapped relative-table confluenceTable" style="width:50%;">
  <colgroup>
   <col style="width: 6.0%;"/>
   <col style="width: 9.13636%;"/>

@@ -1,5 +1,3 @@
-Who Uses What
-=============
 
 ### MetaArchive Inventory of Tools and Hardware
 
@@ -9,7 +7,7 @@ Please add/update your institution's entry below with information about each too
 
 
 
-<table class="wrapped relative-table confluenceTable" style="width: 120.735%;">
+<table class="wrapped relative-table confluenceTable" style="width: 85%;">
  <colgroup>
   <col style="width: 6.0%;"/>
   <col style="width: 9.13636%;"/>
